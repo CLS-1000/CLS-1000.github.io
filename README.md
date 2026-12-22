@@ -15,3 +15,8 @@ npm run build    # static site in dist/
 - Colors and spacing: `src/styles/global.css`
 
 Every push to `main` builds and deploys the site through GitHub Actions, and a daily rebuild picks up new Notitia Civica stories from the newsroom feed.
+
+## Rights
+
+© Matthew J. Lakamp. All rights reserved. This is not open source; see [`LICENSE`](LICENSE).
+Issues are welcome; outside pull requests are not accepted.
