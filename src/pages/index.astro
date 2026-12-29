@@ -24,7 +24,7 @@ const all = stages.flatMap((s) => s.projects);
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>CLS-1000</title>
 <meta name="claude:viewport-fit-sides" content="cover" />
-<meta name="description" content="A family of open-source projects that read public records and keep a trail back to the evidence. Portland, Oregon." />
+<meta name="description" content="A family of projects that read public records and keep a trail back to the evidence. Portland, Oregon." />
 </head>
 <body>
 <header class="top">
@@ -39,6 +39,7 @@ const all = stages.flatMap((s) => s.projects);
       <a href="#projects">Projects</a>
       <a href="#loop">The loop</a>
       <a href="#rules">House rules</a>
+      <a href="#about">About</a>
     </nav>
   </div>
 </header>
@@ -47,7 +48,7 @@ const all = stages.flatMap((s) => s.projects);
   <section class="hero">
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <p class="eyebrow">Open-source civic intelligence · Portland, Oregon</p>
+        <p class="eyebrow">Public-record intelligence · Portland, Oregon</p>
         <h1>Public records, read with a trail back to the evidence.</h1>
         <p class="lede">CLS-1000 is a family of projects that collect what governments, courts and newsrooms publish, test it, and write it up for people to check. A conclusion is only as good as the trail behind it, so every project keeps the trail.</p>
         <div class="cta">
@@ -204,6 +205,33 @@ const all = stages.flatMap((s) => s.projects);
           <li><strong>People decide.</strong> Engines draft; a person decides what is published.</li>
           <li><strong>Nothing is overwritten.</strong> Signals, reports and verdicts are written once and kept.</li>
           <li><strong>Officials are seats.</strong> Local reporting names the office held, not the person.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section id="about" class="band">
+    <div class="wrap about-in">
+      <header class="sec-head">
+        <p class="eyebrow">About</p>
+        <h2>Built by Matthew J. Lakamp</h2>
+        <p class="sub">I build software that checks its own work before anyone has to trust it.</p>
+      </header>
+      <div class="about">
+        <div class="about-copy">
+          <p>In September I found that Oregon’s public bill data was marking vetoed bills as not vetoed. I sent the Legislature a one-line query that showed it. They corrected the data the next day and confirmed it in writing on September 30, 2026.</p>
+          <p>That is the kind of work I like: find what is wrong, prove it, and get it fixed.</p>
+          <p>I am self-taught. I design the systems, write code, and direct AI coding tools, then review and test their work before it merges.</p>
+          <p>Before this I spent about 15 years in restaurants and hotels, where you stay calm, catch mistakes early, and explain things clearly to anyone.</p>
+          <p><strong>I am looking for a role in AI and automation engineering, AI code review, or technical support.</strong></p>
+          <div class="cta">
+            <a class="btn primary" href="mailto:spec1_ops@proton.me">Email me</a>
+            <a class="btn" href="https://github.com/CLS-1000" target="_blank" rel="noopener">See my code</a>
+          </div>
+        </div>
+        <ul class="facts about-facts">
+          <li><strong>11,723 measures</strong> Oregon bill histories replayed by proc_track across four legislative sessions.</li>
+          <li><strong>27 days unattended</strong> PDX-1i ran 98 times from October 22 to November 17, 2026, with no errors.</li>
+          <li><strong>Signed by a person</strong> No Notitia Civica article goes out without a human signature.</li>
         </ul>
       </div>
     </div>
