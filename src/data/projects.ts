@@ -38,7 +38,7 @@ export const stages: Stage[] = [
         slug: 'osint',
         name: 'OSINT',
         role: 'Where the data comes from',
-        body: 'Adapters for news and research feeds, congressional records, foreign-agent filings, court and state legislative records turn each source into one record format. Every claim is cross-checked against independent sources, and recurring narratives are traced to the sources amplifying them.',
+        body: 'Adapters for news and research feeds, congressional records, foreign-agent filings, court and state legislative records turn each source into one record format. Every claim is matched to a saved source, and recurring narratives are traced to the sources amplifying them.',
       },
       {
         slug: 'spec-1',
@@ -65,7 +65,7 @@ export const stages: Stage[] = [
         slug: 'proc_track',
         name: 'proc_track',
         role: 'Replaying the legislature',
-        body: 'Could this bill legally have moved the way the record says? proc_track replays every Oregon measure step by step against chamber procedure, and stops to say why when a history cannot be explained.',
+        body: 'Does the recorded history of this bill make sense? proc_track replays every Oregon measure step by step, checks each step against our map of how bills move through each chamber, and stops to say why when a history cannot be explained.',
         repo: gh('proc_track'),
       },
     ],
